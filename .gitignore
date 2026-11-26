@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/raw/
+data/work/
+data/ancillary/
+data/logs/
+*.h5
+*.part
+*.tmp.tif
+.env
