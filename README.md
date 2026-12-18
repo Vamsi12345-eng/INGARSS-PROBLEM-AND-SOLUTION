@@ -3,7 +3,7 @@
 Surface water and its monsoon change over the Bihar Ganga floodplain from NISAR L- and S-band data.
 Problem statement, approach and results: [PROBLEM_AND_APPROACH.md](PROBLEM_AND_APPROACH.md).
 
-Team Drishya: Vamsi and Sushanth Seepana.
+Team Drishya: Vamsi and Sushanth Seepana. Phase 2 finale (forest types, 3rd place): [INGARSS-PHASE2-FOREST-TYPES](https://github.com/Vamsi12345-eng/INGARSS-PHASE2-FOREST-TYPES).
 
 ![Water maps](results/fig_water_zoom.png)
 
